@@ -1,0 +1,2 @@
+# FairyCasino
+Demo casino site
